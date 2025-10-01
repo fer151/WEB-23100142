@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0");
+
+:root{
+  --icon-color:#2d502c;      
+  --room-color:#432ecc;      
+  --sleep:#6b7280;
+}           
+
+table thead th:first-child::before,
+table tr:first-child th:first-child::before{
+  content: "schedule";
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0,'wght' 500,'GRAD' 0,'opsz' 24;
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
+table td p::before{
+  content: "location_on";
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;
+  margin-right: 6px;
+  vertical-align: -2px;
+  color: var(--room-color);
+}
+
+table td[colspan]::before{
+  content: "bedtime";
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;
+  margin-right: 8px;
+  color: var(--sleep);
+}
+
+
+
+table tr:nth-child(2) td::before{
+  content: "code";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(3) td:nth-child(n+3):nth-child(-n+6)::before{
+  content: "memory"; 
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(4) td::before{
+  content: "dataset";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(5) td:nth-child(2)::before{
+  content: "school";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(6) td::before{
+  content: "bolt";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(8) td:nth-child(n+3):nth-child(-n+6)::before{
+  content: "brush";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table tr:nth-child(9) td::before{
+  content: "timeline";
+  font-family: 'Material Symbols Outlined';
+  margin-right: 6px;
+  color: var(--icon-color);
+}
+
+table td:empty::before{ content: ""; }

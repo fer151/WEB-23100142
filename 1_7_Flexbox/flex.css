@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Logo a la izquierda y links a la derecha */
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+}
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px; /* Espacio entre los enlaces */
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  padding: 5px 10px;
+  transition: background 0.3s;
+}
+.nav-links li a:hover {
+  background-color: blue;
+  border-radius: 5px;
+}
+.logo img {
+  height: 50px;   /* tamaño */
+  width: auto;    /* proporción */
+  display: block; 
+
+}
+img{
+    height: 500px;
+    display: block;
+    margin: 0 auto;
+    justify-content: center;
+}
