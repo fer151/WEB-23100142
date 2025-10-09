@@ -1,3 +1,4 @@
+
 # Aquitectura de una Aplicación 
 ---
 **Nombre del estudiante:** Fernando Guadalupe Campos Villanueva  
@@ -40,5 +41,4 @@ Incluye aspectos como la distribución de responsabilidades entre el cliente y e
 ### 4. Serverless
 - La aplicación se ejecuta en funciones bajo demanda en la nube, sin necesidad de administrar servidores.
 - Reduce costos de infraestructura y facilita la escalabilidad automática.
-
 ---
